@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Optica Egypt Community Discussions
+    url: https://github.com/Optica-Egypt/community/discussions
+    about: Ask questions, share photonics ideas, or connect with students and mentors across Egypt.
+  - name: Section Desk and Participation
+    url: https://optica-egypt.com/join?type=general#participate
+    about: Coordinate chapter events, speaker proposals, or private inquiries with the Optica Egypt Local Section.
+  - name: Security, Privacy, or Consent Concerns
+    url: https://github.com/Optica-Egypt/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities, privacy issues, or consent concerns privately instead of opening a public issue.

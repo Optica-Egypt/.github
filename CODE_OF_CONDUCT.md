@@ -13,6 +13,7 @@ Optica Egypt welcomes students, faculty, researchers, and engineers across all c
 
 - Harassment, intimidation, discrimination, or personal attacks.
 - Plagiarism, fabricated results, or misrepresenting another person's code or research.
+- Submitting AI-generated code or derivations on prohibited small or starter issues, failing to disclose permitted Tier 2 AI assistance, or falsifying human-authorship and verification attestations under the [AI Usage and Academic Integrity Policy](AI_USAGE_POLICY.md).
 - Publishing private information, credentials, or restricted foundry and institutional files.
 
 ## Reporting a concern

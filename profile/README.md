@@ -21,12 +21,12 @@
 | Area | Link |
 | --- | --- |
 | Main Website | [optica-egypt.com](https://optica-egypt.com/) |
-| Interactive Optical Models | [Microring, Fiber, Cavity, Mirror & Nanopillars](https://optica-egypt.com/#research-explorer) |
+| Interactive Optical Models | [Microring, Fiber, Cavity, Mirror, and Nanopillars](https://optica-egypt.com/#research-explorer) |
 | Open-Source Photonics Guide | [optica-egypt.com/open-source](https://optica-egypt.com/open-source) |
-| Student Chapters Directory | [AUC, Zewail City & Cairo University](https://optica-egypt.com/chapters) |
+| Student Chapters Directory | [AUC, Zewail City, and Cairo University](https://optica-egypt.com/chapters) |
 | Egyptian Figures Directory | [optica-egypt.com/figures](https://optica-egypt.com/figures) |
 | Egyptian Thesis Repository | [optica-egypt.com/theses](https://optica-egypt.com/theses) |
-| Blogs & Opening Gallery | [Blogs](https://optica-egypt.com/blogs) / [Gallery](https://optica-egypt.com/gallery) |
+| Blogs and Opening Gallery | [Blogs](https://optica-egypt.com/blogs) / [Gallery](https://optica-egypt.com/gallery) |
 | Community Newsletter | [optica-egypt.com/#newsletter](https://optica-egypt.com/#newsletter) |
 
 ## Public Repositories

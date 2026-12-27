@@ -1,0 +1,56 @@
+<p align="center">
+  <a href="https://optica-egypt.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://optica-egypt.com/branding/optica-egypt-combination-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://optica-egypt.com/branding/optica-egypt-combination-light.svg" />
+      <img alt="Optica Egypt Local Section" src="https://optica-egypt.com/branding/FullOnTransparent.svg" width="320" />
+    </picture>
+  </a>
+</p>
+
+<h1 align="center">Optica Egypt Local Section</h1>
+
+<p align="center">
+  Official GitHub organization of the <a href="https://optica-egypt.com/">Optica Egypt Local Section</a>, connecting students, researchers, educators, and engineers across Egypt through reproducible open-source optics and photonics work.
+</p>
+
+---
+
+## Explore Optica Egypt
+
+| Area | Link |
+| --- | --- |
+| Main Website | [optica-egypt.com](https://optica-egypt.com/) |
+| Interactive Optical Models | [Microring, Fiber, Cavity, Mirror & Nanopillars](https://optica-egypt.com/#research-explorer) |
+| Open-Source Photonics Guide | [optica-egypt.com/open-source](https://optica-egypt.com/open-source) |
+| Student Chapters Directory | [AUC, Zewail City & Cairo University](https://optica-egypt.com/chapters) |
+| Egyptian Figures Directory | [optica-egypt.com/figures](https://optica-egypt.com/figures) |
+| Egyptian Thesis Repository | [optica-egypt.com/theses](https://optica-egypt.com/theses) |
+| Blogs & Opening Gallery | [Blogs](https://optica-egypt.com/blogs) / [Gallery](https://optica-egypt.com/gallery) |
+| Community Newsletter | [optica-egypt.com/#newsletter](https://optica-egypt.com/#newsletter) |
+
+## Public Repositories
+
+| Repository | Purpose |
+| --- | --- |
+| [`Optica-Egypt/photonics-examples`](https://github.com/Optica-Egypt/photonics-examples) | Reproducible Python examples for silicon photonics, fiber optics, cavities, and simulation verification |
+| [`Optica-Egypt/community`](https://github.com/Optica-Egypt/community) | Student project showcases, collaborator invitations, and open-source review requests |
+| [`Optica-Egypt/.github`](https://github.com/Optica-Egypt/.github) | Organization profile, contributing guide, conduct expectations, and issue/PR templates |
+
+## Two Ways to Collaborate
+
+### 1. Share your own repository and invite us as collaborators
+Keep full ownership of your graduation project, photonic layout, or simulation notebook on your own GitHub account:
+- Open a showcase issue in [`Optica-Egypt/community`](https://github.com/Optica-Egypt/community/issues/new/choose) using the **Student Project Showcase** template.
+- Optionally invite an Optica Egypt maintainer as a collaborator for code structure, physics verification, or documentation feedback.
+
+### 2. Contribute via Pull Request
+- Fork [`Optica-Egypt/photonics-examples`](https://github.com/Optica-Egypt/photonics-examples).
+- Pick an open issue labeled `good first issue`.
+- Add or reproduce a Python example using `gdsfactory`, `Femwell`, `Meep`, or analytic optics, verify its output against theory, and open a pull request.
+
+## Community Ground Rules
+
+- Omit confidential lab datasets, foundry PDK files, unpublished results, and personal contact details from public issues and pull requests.
+- Credit original authors, cite papers or documentation, and record software versions, units, and assumptions.
+- Send sensitive or private coordination requests through [optica-egypt.com/join](https://optica-egypt.com/join?type=general#participate) or `info@optica-egypt.com`.

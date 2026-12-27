@@ -19,7 +19,7 @@ Briefly explain the physics and implementation without copying boilerplate:
 
 ## Academic Integrity and AI Usage Attestation
 
-Read the [AI Usage and Academic Integrity Policy](https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md).
+Read the [AI Usage and Academic Integrity Policy](https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md) and our [No AI Training Policy](https://github.com/Optica-Egypt/.github/blob/main/NO_AI_TRAINING.md). By submitting a pull request, your contribution is shared for human education and science under the repository `LICENSE` (No AI/ML Training, `TDM-Reservation: 1`).
 
 - [ ] This submission was written and verified by me without generative AI tools (mandatory for all good first issues, small problems, and starter examples).
 - [ ] I understand and can explain every equation, parameter, and line of code during maintainer review.

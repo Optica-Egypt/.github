@@ -1,0 +1,32 @@
+name: New Photonics Example Proposal
+description: Propose or claim a reproducible optics/photonics tutorial example
+title: "[Example]: "
+labels: ["enhancement", "good first issue"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Optics or photonics topic
+      placeholder: e.g. Step-index fiber NA, directional coupler, Fabry-Perot cavity
+    validations:
+      required: true
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Primary tool
+      options:
+        - Python (numpy / matplotlib)
+        - gdsfactory / KLayout
+        - Femwell
+        - Meep FDTD
+        - SiEPIC-Tools
+        - Other open-source tool
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Analytic benchmark or expected verification check
+      description: Describe the reference formula, limiting case, or published figure this example reproduces.
+    validations:
+      required: true

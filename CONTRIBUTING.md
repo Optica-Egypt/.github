@@ -14,3 +14,11 @@ Thank you for helping grow open-source optics and photonics in Egypt.
 - Include units, boundary conditions, and an analytic reference or sanity check.
 - Separate code, data, and figure permissions clearly in your README.
 - Never commit secrets, personal emails, National IDs, or restricted foundry PDKs.
+
+## Academic integrity and AI usage policy
+
+Optica Egypt prioritizes educational learning and scientific rigour. Read the full [AI Usage and Academic Integrity Policy](https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md) before opening a pull request.
+
+- **Zero AI on small problems and starter issues**: generative AI tools are strictly forbidden on issues labeled `good first issue`, `no-ai`, `small-problem`, or `photonics-example`, and on single-file examples under `examples/`.
+- **Automated screening**: pull requests and issues are screened by the `AI Policy Check` GitHub Action to catch AI commit trailers, config files, explicit markers, missing attestations, and heuristic review signals.
+- **Maintainer walkthrough check**: you may be asked to explain your governing equation, units, limiting case, or test logic in your own words before a PR is merged.

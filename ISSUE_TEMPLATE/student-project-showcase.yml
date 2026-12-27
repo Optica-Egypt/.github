@@ -46,3 +46,5 @@ body:
           required: true
         - label: No confidential data, credentials, or licensed foundry PDK files are included.
           required: true
+        - label: I read the AI Usage Policy (https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md); any permitted Tier 2 AI assistance is truthfully disclosed and all physics, citations, and results were independently verified by humans.
+          required: true

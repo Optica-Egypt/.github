@@ -51,6 +51,7 @@ Keep full ownership of your graduation project, photonic layout, or simulation n
 
 ## Community Ground Rules
 
+- **No AI on small problems or starter issues**: generative AI code and derivations are strictly prohibited on `good first issue`, `no-ai`, and introductory examples. Read the [AI Usage and Academic Integrity Policy](https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md).
 - Omit confidential lab datasets, foundry PDK files, unpublished results, and personal contact details from public issues and pull requests.
 - Credit original authors, cite papers or documentation, and record software versions, units, and assumptions.
 - Send sensitive or private coordination requests through [optica-egypt.com/join](https://optica-egypt.com/join?type=general#participate) or `info@optica-egypt.com`.

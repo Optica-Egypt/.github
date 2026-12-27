@@ -6,6 +6,9 @@ contact_links:
   - name: Section Desk and Participation
     url: https://optica-egypt.com/join?type=general#participate
     about: Coordinate chapter events, speaker proposals, or private inquiries with the Optica Egypt Local Section.
+  - name: AI Usage and Academic Integrity Policy
+    url: https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md
+    about: Read our strict zero-AI rule for small problems and starter issues, plus disclosure rules for larger projects.
   - name: Security, Privacy, or Consent Concerns
     url: https://github.com/Optica-Egypt/.github/blob/main/SECURITY.md
     about: Report vulnerabilities, privacy issues, or consent concerns privately instead of opening a public issue.

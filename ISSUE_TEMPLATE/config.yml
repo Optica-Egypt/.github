@@ -9,6 +9,9 @@ contact_links:
   - name: AI Usage and Academic Integrity Policy
     url: https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md
     about: Read our strict zero-AI rule for small problems and starter issues, plus disclosure rules for larger projects.
+  - name: No AI Training and TDM Rights Reservation
+    url: https://github.com/Optica-Egypt/.github/blob/main/NO_AI_TRAINING.md
+    about: Student code, examples, and community work are excluded from AI/ML model training and dataset scraping.
   - name: Security, Privacy, or Consent Concerns
     url: https://github.com/Optica-Egypt/.github/blob/main/SECURITY.md
     about: Report vulnerabilities, privacy issues, or consent concerns privately instead of opening a public issue.

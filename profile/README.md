@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://optica-egypt.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://optica-egypt.com/branding/optica-egypt-combination-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://optica-egypt.com/branding/optica-egypt-combination-light.svg" />
-      <img alt="Optica Egypt Local Section" src="https://optica-egypt.com/branding/FullOnTransparent.svg" width="320" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Optica-Egypt/.github/main/profile/assets/optica-egypt-combination-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Optica-Egypt/.github/main/profile/assets/optica-egypt-combination-light.svg" />
+      <img alt="Optica Egypt Local Section" src="https://raw.githubusercontent.com/Optica-Egypt/.github/main/profile/assets/optica-egypt-combination-light.svg" width="320" />
     </picture>
   </a>
 </p>

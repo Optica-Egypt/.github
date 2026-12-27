@@ -51,7 +51,7 @@ Keep full ownership of your graduation project, photonic layout, or simulation n
 
 ## Community Ground Rules
 
-- **No AI model training on student work**: all section examples, showcase directories, and student contributions are protected under the Optica Egypt Educational and Scientific License (No AI/ML Training) v1.0 and TDM rights reservation (`TDM-Reservation: 1`). Read the [No AI Training Policy](https://github.com/Optica-Egypt/.github/blob/main/NO_AI_TRAINING.md).
+- **No AI model training or automated AI use on student work**: all section examples, showcase directories, and student contributions are protected under the Optica Egypt Educational and Scientific License (No AI Training or Automated AI Use) v1.1 (`TDM-Reservation: 1`), forbidding both model training and automated AI/RAG/agent ingestion without explicit prior written permission from the author and section. Read the [No AI Training Policy and license trade-offs](https://github.com/Optica-Egypt/.github/blob/main/NO_AI_TRAINING.md).
 - **No AI on small problems or starter issues**: generative AI code and derivations are strictly prohibited on `good first issue`, `no-ai`, and introductory examples. Read the [AI Usage and Academic Integrity Policy](https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md).
 - Omit confidential lab datasets, foundry PDK files, unpublished results, and personal contact details from public issues and pull requests.
 - Credit original authors, cite papers or documentation, and record software versions, units, and assumptions.

@@ -30,3 +30,10 @@ body:
       description: Describe the reference formula, limiting case, or published figure this example reproduces.
     validations:
       required: true
+  - type: checkboxes
+    id: academic_integrity
+    attributes:
+      label: Academic integrity check
+      options:
+        - label: I read the AI Usage Policy (https://github.com/Optica-Egypt/.github/blob/main/AI_USAGE_POLICY.md) and understand that generative AI is strictly forbidden on small problems and starter examples.
+          required: true

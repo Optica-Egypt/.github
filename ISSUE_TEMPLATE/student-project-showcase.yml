@@ -1,0 +1,48 @@
+name: Student Project Showcase / Review Request
+description: Share your own optics or photonics repo, invite collaborators, or request technical review
+title: "[Showcase]: "
+labels: ["student-project", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep full ownership of your repository. Leave private data, foundry files, and personal contact details out of public issues.
+  - type: input
+    id: repo_url
+    attributes:
+      label: Public repository URL
+      placeholder: https://github.com/username/project-name
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: University or affiliation (optional)
+      placeholder: e.g. Cairo University, Ain Shams University, AUC, Zewail City
+  - type: dropdown
+    id: collab_mode
+    attributes:
+      label: What kind of collaboration do you want?
+      options:
+        - Technical review via issues / PRs (keep repo in my account)
+        - Invite an Optica Egypt maintainer as a collaborator
+        - Looking for student teammates
+        - List in Optica Egypt community directory
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Project summary and what can be reproduced
+      description: Explain the physics problem, tools used (e.g. gdsfactory, Femwell, Meep, Python), and how to run it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Public sharing checks
+      options:
+        - label: I hold permission from authors/supervisors to share this link publicly.
+          required: true
+        - label: No confidential data, credentials, or licensed foundry PDK files are included.
+          required: true

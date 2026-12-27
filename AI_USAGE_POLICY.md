@@ -52,6 +52,10 @@ Before merging a contribution, a maintainer may ask the author to briefly explai
 - **First violation on a small or starter issue**: the PR or issue is labeled (`ai-policy-violation` or `needs-human-verification`), feedback is posted explaining this policy, and maintainers will either close the submission or ask for a clean human-authored rewrite.
 - **Repeated violations, falsified attestations, or fabricated scientific claims**: handled under the [Community Conduct Expectations](CODE_OF_CONDUCT.md) and may result in temporary or permanent restriction from organization repositories.
 
+## Protection Against AI Model Training (No Scraping Student Work)
+
+In addition to prohibiting generative AI on small and starter problems, Optica Egypt explicitly forbids AI companies, commercial labs, and automated scrapers from using our students' code, derivations, theses, figures, or documentation to train, fine-tune, evaluate, or build AI/ML models. Public repositories use the **Optica Egypt Educational and Scientific License (No AI/ML Training) v1.0** (`LICENSE`), W3C `TDM-Reservation: 1`, `ai.txt`, and `robots.txt` opt-outs. Read the [No AI Training and TDM Rights Reservation Policy](https://github.com/Optica-Egypt/.github/blob/main/NO_AI_TRAINING.md).
+
 ## Reporting and Questions
 
 If you have questions about whether a tool is permitted for a specific project, ask in an issue or discussion **before** submitting work. Report concerns privately through the [Optica Egypt section desk](https://optica-egypt.com/join?type=general#participate) or email `info@optica-egypt.com`.
